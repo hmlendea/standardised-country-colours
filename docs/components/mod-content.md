@@ -1,6 +1,6 @@
 # Component: mod content
 
-The mod content is the build's entire product: a single country-definition file per game carrying 135 injections.
+The mod content is the build's entire product: one colour artefact per game edition. Victoria 3 receives a single country-definition file carrying 164 injections; Hearts of Iron IV receives a rewritten `common/countries/colors.txt` plus 41 per-country files; Imperator: Rome receives 67 per-country `setup/countries/` files.
 
 ## Location
 
@@ -64,9 +64,9 @@ INJECT:ROM = {
 
 | Property | Value |
 |----------|-------|
-| Entries | 135 |
-| Distinct tags | 135 |
-| Comment lines matching the provenance pattern | 135 |
+| Entries | 164 |
+| Distinct tags | 164 |
+| Comment lines matching the provenance pattern | 164 |
 | Entries with a palette-name suffix | 20 |
 | Entries whose colour equals vanilla exactly | 1 (`SCA`) |
 | Entries within 8 of a component of vanilla | 3 (`APC`, `BAH`, `SCA`) |
