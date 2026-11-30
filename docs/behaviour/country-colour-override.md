@@ -4,7 +4,7 @@ This document describes what a player observes. The mechanism is documented in [
 
 ## The observed behaviour
 
-When the mod is enabled, 135 countries render with a different map colour from vanilla. The change is visible in three places that all read the same value:
+When the mod is enabled, 164 countries render with a different map colour from vanilla. The change is visible in three places that all read the same value:
 
 | Surface | Appearance |
 |---------|------------|
@@ -21,7 +21,7 @@ When the mod is enabled, 135 countries render with a different map colour from v
 | Austria (`AUS`) | `#D3DCF0` | `#C8102E` | From pale blue to red |
 | Central Europe (`HRE`) | `#FAFAF5` | `#000000` | From near-white to black |
 | Colombia (`CLM`) | `#FFEAA8` | `#012A6C` | From cream to navy |
-| Cyprus (`CYP`) | `#4E4B27` | `#FFFFFF` | From olive to white |
+| Cyprus (`CYP`) | `#4E4B27` | `#F6D27C` | From olive to sand |
 | Georgia (`GEO`) | `#D22D2D` | `#F9F9F9` | From red to near-white |
 | Japan (`JAP`) | `#C2353C` | `#FFFFFF` | From red to white |
 | Persia (`PER`) | `#3C96E6` | `#12CCF5` | From a muted azure to a vivid cyan |
@@ -31,7 +31,7 @@ The full set is in [colour-mappings.md](../colour-mappings.md).
 
 ## Where the effect is visible
 
-The 135 mapped tags divide into three practical groups.
+The 164 mapped tags divide into three practical groups.
 
 | Group | Count | When a player sees the colour |
 |-------|-------|-------------------------------|

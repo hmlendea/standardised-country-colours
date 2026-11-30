@@ -108,6 +108,7 @@ COUNTRY_PALETTE_ENTRIES = {
     'KUR': 'Kurdistan',
     'KYR': 'Kyrgyzstan',
     'LAT': 'Latvia',
+    'LBA': 'Libya',
     'LIT': 'Lithuania',
     'LUX': 'Luxembourg',
     'MAC': 'Macedonia',
