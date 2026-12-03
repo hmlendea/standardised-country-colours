@@ -79,6 +79,7 @@ COUNTRY_FILE_HEADER_LINES = [
 COUNTRY_PALETTE_ENTRIES = {
     'ACH': 'Achaea',
     'ALB': 'Albania',
+    'ALG': 'Algeria',
     'ALN': 'Alania',
     'ALT': 'Altai',
     'AQN': 'Aquitaine',
@@ -162,6 +163,7 @@ COUNTRY_PALETTE_ENTRIES = {
     'POL': 'Poland',
     'POR': 'Portugal',
     'PRM': 'Perm',
+    'RGG': 'Reggio',
     'SAV': 'Savoy',
     'SCO': 'Scotland',
     'SER': 'Serbia',
@@ -186,6 +188,7 @@ COUNTRY_PALETTE_ENTRIES = {
 # country definitions by region, so the override must land in the same file the
 # tag already reads.
 COUNTRY_FILE_PATHS = {
+    'ALG': 'maghreb.txt',
     'BLN': 'indonesia.txt',
     'BNY': 'east_africa.txt',
     'BOW': 'indonesia.txt',
@@ -272,6 +275,7 @@ COUNTRY_FILE_PATHS = {
     'POL': 'poland.txt',
     'POR': 'iberia.txt',
     'PRM': 'russia.txt',
+    'RGG': 'italy.txt',
     'SAV': 'france.txt',
     'SCO': 'british_isles.txt',
     'SER': 'balkans.txt',
