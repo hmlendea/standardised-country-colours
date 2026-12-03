@@ -74,7 +74,7 @@ The mod is published for Europa Universalis V, Hearts of Iron IV, Imperator: Rom
 
 | Game | Steam Workshop | Nexus Mods |
 |------|----------------|------------|
-| Europa Universalis V | Not yet published | [25](https://nexusmods.com/europauniversalisv/mods/25) |
+| Europa Universalis V | [3850010241](https://steamcommunity.com/sharedfiles/filedetails/?id=3850010241) | [25](https://nexusmods.com/europauniversalisv/mods/25) |
 | Hearts of Iron IV | [3845820843](https://steamcommunity.com/sharedfiles/filedetails/?id=3845820843) | [183](https://nexusmods.com/heartsofironiv/mods/183) |
 | Imperator: Rome | [3845414842](https://steamcommunity.com/sharedfiles/filedetails/?id=3845414842) | [36](https://nexusmods.com/imperatorrome/mods/36) |
 | Victoria 3 | [3844790373](https://steamcommunity.com/sharedfiles/filedetails/?id=3844790373) | [54](https://nexusmods.com/victoria3/mods/54) |

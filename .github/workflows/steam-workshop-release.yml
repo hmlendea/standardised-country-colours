@@ -11,8 +11,38 @@ on:
         required: true
 
 jobs:
+  eu5:
+    name: Europa Universalis V
+    runs-on: ubuntu-latest
+
+    env:
+      VERSION: ${{ inputs.tag || github.ref_name }}
+
+    steps:
+    - uses: actions/checkout@v7
+      with:
+        ref: ${{ env.VERSION }}
+
+    - name: Build the mod
+      run: |
+        python3 scripts/build.py --game eu5 --version "${VERSION#v}"
+
+    - name: Upload to Steam Workshop
+      uses: hmlendea/steam-workshop-update@latest
+      with:
+        appid: 3450310
+        itemid: 3850010241
+        path: "out/eu5/standardised-country-colours/"
+        changenote: "[url=https://github.com/hmlendea/standardised-country-colours/releases/tag/${{env.VERSION}}]Version ${{env.VERSION}}[/url]"
+        icon: "out/eu5/standardised-country-colours/thumbnail.png"
+      env:
+        STEAM_USERNAME: ${{secrets.STEAM_USERNAME}}
+        STEAM_PASSWORD: ${{secrets.STEAM_PASSWORD}}
+        STEAM_2FASEED: ${{secrets.STEAM_2FA_SEED}}
+
   hoi4:
     name: Hearts of Iron IV
+    needs: eu5
     runs-on: ubuntu-latest
 
     env:
