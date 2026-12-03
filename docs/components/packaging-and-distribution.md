@@ -23,7 +23,7 @@ The published-release trigger is deliberate: it decouples packaging from pushing
 | Build the release archive | `zip -r` | Produces `standardised-country-colours_<group>_<version>.zip` containing the mod folder |
 | Publish the release asset | `softprops/action-gh-release@v2` | Attaches the archive to the release |
 
-The workflow defines three jobs, `hoi4`, `victoria3`, and `imperator`, each with its own `GAME` and `GROUP` environment variables. All jobs run the same steps in parallel.
+The workflow defines four jobs, `eu5`, `hoi4`, `imperator`, and `victoria3`, each with its own `GAME` and `GROUP` environment variables. All jobs run the same steps in parallel. Europa Universalis V is published on GitHub only, because no Workshop item or Nexus Mods file exists for it yet.
 
 `VERSION` resolves to `${{ inputs.tag || github.event.release.tag_name }}` so a manual run publishes the same assets a released run would.
 
@@ -56,7 +56,7 @@ The workflow defines three jobs, `hoi4`, `victoria3`, and `imperator`, each with
 | Build the mod | `python3 scripts/build.py --game <game> --version "${VERSION#v}"` | Renders the mod folder at the tag's version |
 | Upload to Steam Workshop | `hmlendea/steam-workshop-update@latest` | Publishes `out/<group>/standardised-country-colours/` to the matching Workshop item, adds a changenote linking to the GitHub release |
 
-The workflow defines three serial jobs, `hoi4`, `imperator`, and `victoria3`. Hearts of Iron IV publishes to Workshop item `3845820843` for Steam app `394360`; Victoria 3 publishes to Workshop item `3844790373` for Steam app `529340`; Imperator: Rome publishes to Workshop item `3845414842` for Steam app `859580`. Serial execution prevents concurrent Steam Guard logins for the shared publishing account.
+The workflow defines three serial jobs, `hoi4`, `imperator`, and `victoria3`. Hearts of Iron IV publishes to Workshop item `3845820843` for Steam app `394360`; Imperator: Rome publishes to Workshop item `3845414842` for Steam app `859580`; Victoria 3 publishes to Workshop item `3844790373` for Steam app `529340`. Serial execution prevents concurrent Steam Guard logins for the shared publishing account.
 
 Each upload step supplies `icon: "out/<group>/standardised-country-colours/thumbnail.png"`, so the descriptor's `previewfile` is the mod's Workshop artwork. The action downscales the image to a 512-pixel limit before upload, so the `thumbnail.png` in the build output may be larger than the Workshop dimensions require.
 
@@ -120,7 +120,7 @@ standardised-country-colours_<version>.zip
     └── thumbnail.png
 ```
 
-The Victoria 3 archive nests the `.metadata/` layout shown above; the Imperator: Rome archive holds `descriptor.mod`, a sibling `.mod` file, and the `setup/countries/` tree instead. In both cases the archive's top-level entry is the mod folder itself, so extracting it into the mod directory produces the layout the launcher expects. Extracting its contents directly into the mod directory would scatter the content folders at the wrong level.
+The Europa Universalis V and Victoria 3 archives contain the `.metadata/` layout shown above; the Imperator: Rome archive holds `descriptor.mod`, a sibling `.mod` file, and the `setup/countries/` tree instead. In all cases the archive's top-level entry is the mod folder itself, so extracting it into the mod directory produces the layout the launcher expects. Extracting its contents directly into the mod directory would scatter the content folders at the wrong level.
 
 ## Manual distribution
 

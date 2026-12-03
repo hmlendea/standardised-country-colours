@@ -1,6 +1,6 @@
 # Behaviour: map colour conflicts
 
-The mod injects a definition colour, which is the lowest of the three colour sources the engine consults. This document describes when the injected value is not what the player sees.
+The Victoria 3 edition injects a definition colour, which is the lowest of the three colour sources that engine consults. This document describes when the injected value is not what the player sees; other editions have game-specific conflict rules.
 
 ## Layer interaction
 

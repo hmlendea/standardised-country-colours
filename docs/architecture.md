@@ -1,6 +1,6 @@
 # Architecture
 
-This document elaborates on the root [ARCHITECTURE.md](../ARCHITECTURE.md). It concentrates on the colour pipeline and the precedence layers that determine the colour a player actually sees. Read the root document first for the system context, component responsibilities, and design constraints.
+This document elaborates on the root [ARCHITECTURE.md](../ARCHITECTURE.md). It concentrates on the colour pipeline and the precedence layers that determine the colour a player actually sees, illustrated with the Victoria 3 edition; the other editions reach the same palette through their own override mechanism. Read the root document first for the system context, component responsibilities, and design constraints.
 
 ## The pipeline in one view
 

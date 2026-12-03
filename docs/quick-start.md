@@ -4,13 +4,14 @@
 
 The mod is distributed through the Steam Workshop, Nexus Mods, and GitHub Releases. There is no Paradox Mods or package-manager route at version `1.0.0`.
 
-1. Download the archive for your game from the [releases page](https://github.com/hmlendea/standardised-country-colours/releases/latest), for example `standardised-country-colours_vic3_<version>.zip` or `standardised-country-colours_imperator_<version>.zip`.
-2. Extract the archive so that `standardised-country-colours/.metadata/metadata.json` exists inside your Victoria 3 or Imperator: Rome mod directory.
+1. Download the archive for your game from the [releases page](https://github.com/hmlendea/standardised-country-colours/releases/latest), for example `standardised-country-colours_vic3_<version>.zip`, `standardised-country-colours_eu5_<version>.zip`, or `standardised-country-colours_imperator_<version>.zip`.
+2. Extract the archive so that `standardised-country-colours/.metadata/metadata.json` exists inside your Europa Universalis V, Hearts of Iron IV, Imperator: Rome, or Victoria 3 mod directory.
 3. Add the mod to a playset in the launcher and enable it.
 
 The mod directory is per game edition:
 
-- Victoria 3: GNU/Linux `~/.local/share/Paradox Interactive/Victoria 3/mod/` · macOS `~/Library/Application Support/Paradox Interactive/Victoria 3/mod/` · Windows `%USERPROFILE%\Documents\Paradox Interactive\Victoria 3\mod\`
+- Europa Universalis V: GNU/Linux `~/.local/share/Paradox Interactive/Europa Universalis V/mod/` · macOS `~/Library/Application Support/Paradox Interactive/Europa Universalis V/mod/` · Windows `%USERPROFILE%\Documents\Paradox Interactive\Europa Universalis V\mod\`
+- Victoria 3: GNU/Linux `~/.local/share/Paradox Interactive/Victoria 3/mod/` · macOS `~/Library/Application Support/Paradox Interactive/Victoria 3/mod/` · Windows `%USERPROFILE%\Documents\Paradox Interactive\Victoria 3\mod/`
 - Imperator: Rome: GNU/Linux `~/.local/share/Paradox Interactive/ImperatorRome/mod/` · macOS `~/Library/Application Support/Paradox Interactive/ImperatorRome/mod/` · Windows `%USERPROFILE%\Documents\Paradox Interactive\ImperatorRome\mod\`
 
 Do not extract into the game installation directory. The games never load mods from `<steam>/steamapps/common/<game>/`.

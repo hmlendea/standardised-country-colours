@@ -13,6 +13,7 @@
 | Dependency | Responsibility | Consequence |
 |------------|----------------|-------------|
 | `src/colours.md` palette snapshot | Source of every standardised value and its attribution | The build derives the values from it; the repository records the snapshot |
+| `vanilla/eu5/` snapshot | Source of the vanilla regional country files the Europa Universalis V build rewrites | Committed, so the build needs no game installation; a stale snapshot makes the output diverge from the shipped game |
 | `vanilla/imperator/` snapshot | Source of the vanilla index and country files the Imperator build preserves | Committed, so the build needs no game installation; a stale snapshot makes the output diverge from the shipped game |
 | Hex-to-decimal conversion | Converts `#RRGGBB` to three 0–255 components | Performed by `scripts/build.py`, so a wrong conversion is a build defect rather than a silent mis-colour |
 | Tag resolution | Maps a palette entry name to a three-letter tag | Hardcoded in the game edition's `config.py`; a wrong tag colours the wrong country and is immediately visible |

@@ -9,16 +9,16 @@ standardised-country-colours/.metadata/thumbnail.png
 
 These paths are inside the built folder (`out/<game>/standardised-country-colours/`). `metadata.json` is rendered by the edition of `scripts/build.py` from the identity constants in `scripts/games/<game>/config.py` and the `--version` argument, so it is never hand-edited. The shared preview artwork is copied from `src/preview.png`.
 
-## Current values (Victoria 3)
+## Current values (Europa Universalis V)
 
 ```json
 {
   "name": "Standardised Country Colours",
-  "id": "com.github.hmlendea.vic3-standardised-country-colours",
+  "id": "com.github.hmlendea.eu5-standardised-country-colours",
   "version": "1.0.0",
-  "game_id": "victoria3",
+  "game_id": "eu5",
   "picture": "thumbnail.png",
-  "supported_game_version": "1.15.*",
+  "supported_game_version": "1.4.*",
   "short_description": "Standardised map colours for selectable countries",
   "tags": ["Map", "Historical"],
   "relationships": [],
@@ -47,6 +47,25 @@ These paths are inside the built folder (`out/<game>/standardised-country-colour
 }
 ```
 
+## Current values (Victoria 3)
+
+```json
+{
+  "name": "Standardised Country Colours",
+  "id": "com.github.hmlendea.vic3-standardised-country-colours",
+  "version": "1.0.0",
+  "game_id": "victoria3",
+  "picture": "thumbnail.png",
+  "supported_game_version": "1.15.*",
+  "short_description": "Standardised map colours for selectable countries",
+  "tags": ["Map", "Historical"],
+  "relationships": [],
+  "game_custom_data": {
+    "multiplayer_synchronized": true
+  }
+}
+```
+
 ## Field effects
 
 | Field | Effect | Change policy |
@@ -54,7 +73,7 @@ These paths are inside the built folder (`out/<game>/standardised-country-colour
 | `name` | Launcher display name and, by default, the Workshop title | May change; it is user-visible branding |
 | `id` | Stable identity used by updates and relationships | **Never** change; a new id orphans every published reference |
 | `version` | Launcher version label | Supplied by the `--version` build argument; bump with every release |
-| `game_id` | Tells the launcher which game the folder belongs to | Fixed at `victoria3` in `scripts/games/victoria3/config.py` |
+| `game_id` | Tells the launcher which game the folder belongs to | Fixed at `eu5`, `hoi4`, `imperator`, or `victoria3` in the edition's `scripts/games/<game>/config.py` |
 | `picture` | Names the launcher thumbnail file beside the JSON | Must match an existing file in the same directory |
 | `supported_game_version` | Range the launcher considers compatible | Review on every game patch |
 | `short_description` | Launcher subtitle | May change |
@@ -72,7 +91,7 @@ These paths are inside the built folder (`out/<game>/standardised-country-colour
 | `picture` file | The mod is listed without artwork |
 | `supported_game_version` matching the installed build | The launcher marks the mod as outdated |
 
-Note the contrast with Imperator: Rome, Stellaris, CK3, and EU5, which require an outer `.mod` descriptor as well. Victoria 3 identifies a mod solely by `.metadata/metadata.json`.
+Note the contrast with Imperator: Rome, Stellaris, and CK3, which require an outer `.mod` descriptor as well. Europa Universalis V and Victoria 3 identify a mod solely by `.metadata/metadata.json`.
 
 ## Thumbnails
 

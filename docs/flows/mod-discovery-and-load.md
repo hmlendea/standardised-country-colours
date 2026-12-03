@@ -9,7 +9,7 @@ sequenceDiagram
   participant U as User
   participant L as Paradox launcher
   participant FS as Mod directory
-  participant E as Victoria 3 engine
+  participant E as Game engine
   participant G as Game content tree
   U->>L: Enable the mod in a playset
   L->>FS: Enumerate mod directory

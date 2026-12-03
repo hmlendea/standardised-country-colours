@@ -3,7 +3,7 @@
 
 # Standardised Country Colours
 
-A cross-game project that assigns consistent, historically inspired map colours to selectable countries in various grand strategy games. Currently supports Hearts of Iron IV, Imperator: Rome, and Victoria 3.
+A cross-game project that assigns consistent, historically inspired map colours to selectable countries in various grand strategy games. Currently supports Europa Universalis V, Hearts of Iron IV, Imperator: Rome, and Victoria 3.
 
 ## 📑 Table of Contents
 
@@ -33,7 +33,7 @@ A cross-game project that assigns consistent, historically inspired map colours 
 
 ## ✨ Capabilities
 
-- Standardised map colours for 164 countries, applied through each game's definition-injection mechanism
+- Standardised map colours for the mapped countries in four supported games, using each game's country-definition override mechanism
 - A single shared palette, so neighbouring countries no longer share near-identical map colours
 - Historical and flag-derived colours, sourced from established strategy-game palettes and national flags
 - Colour-only overrides: every other field of the affected country definition, such as tier, culture, and capital, is left to the base game
@@ -70,18 +70,24 @@ Each affected country receives the standardised colour when the country definiti
 [![Obtain it from Steam Workshop](https://raw.githubusercontent.com/hmlendea/readme-assets/master/badges/stores/steam-workshop.png)](https://steamcommunity.com/sharedfiles/filedetails/?id=3844790373)
 [![Obtain it from GitHub](https://raw.githubusercontent.com/hmlendea/readme-assets/master/badges/stores/github.png)](https://github.com/hmlendea/standardised-country-colours/releases)
 
-The mod is published for Hearts of Iron IV, Imperator: Rome and Victoria 3:
+The mod is published for Europa Universalis V, Hearts of Iron IV, Imperator: Rome and Victoria 3:
 
 | Game | Steam Workshop | Nexus Mods |
 |------|----------------|------------|
+| Europa Universalis V | Not yet published | Not yet published |
 | Hearts of Iron IV | [3845820843](https://steamcommunity.com/sharedfiles/filedetails/?id=3845820843) | [183](https://nexusmods.com/heartsofironiv/mods/183) |
-| Victoria 3 | [3844790373](https://steamcommunity.com/sharedfiles/filedetails/?id=3844790373) | [54](https://nexusmods.com/victoria3/mods/54) |
 | Imperator: Rome | [3845414842](https://steamcommunity.com/sharedfiles/filedetails/?id=3845414842) | [36](https://nexusmods.com/imperatorrome/mods/36) |
+| Victoria 3 | [3844790373](https://steamcommunity.com/sharedfiles/filedetails/?id=3844790373) | [54](https://nexusmods.com/victoria3/mods/54) |
+
+Europa Universalis V is published on GitHub only for now; its archive `standardised-country-colours_eu5_<version>.zip` is attached to each release.
 
 ### Manual Installation
 
 1. Download the [latest release](https://github.com/hmlendea/standardised-country-colours/releases/latest) for your game edition
 2. Extract the contents into the game's mod directory:
+   - Europa Universalis V Linux: `~/.local/share/Paradox Interactive/Europa Universalis V/mod/`
+   - Europa Universalis V macOS: `~/Library/Application Support/Paradox Interactive/Europa Universalis V/mod/`
+   - Europa Universalis V Windows: `%USERPROFILE%\Documents\Paradox Interactive\Europa Universalis V\mod\`
    - Hearts of Iron IV Linux: `~/.local/share/Paradox Interactive/Hearts of Iron IV/mod/`
    - Hearts of Iron IV macOS: `~/Library/Application Support/Paradox Interactive/Hearts of Iron IV/mod/`
    - Hearts of Iron IV Windows: `%USERPROFILE%\Documents\Paradox Interactive\Hearts of Iron IV/mod/`
@@ -107,6 +113,7 @@ Remove the previously extracted `standardised-country-colours` directory, then e
 
 | Component | Supported Versions | Notes |
 |-----------|--------------------|-------|
+| Europa Universalis V | `1.4.*` | Declared as `supported_game_version` in `.metadata/metadata.json` |
 | Hearts of Iron IV | `1.20.*` | Declared as `supported_version` in the mod descriptor |
 | Imperator: Rome | `2.0.*` | Declared as `supported_version` in the mod descriptor |
 | Victoria 3 (older releases) | Not supported | The mod uses definition-injection keywords that require a compatible content revision |
@@ -123,7 +130,7 @@ For the detailed description of how the application handles privacy and personal
 
 | Workflow | Purpose | What it does |
 |----------|---------|--------------|
-| [ github-release.yml ](https://github.com/hmlendea/standardised-country-colours/blob/master/.github/workflows/github-release.yml) | Publish the mod package | Runs on a published release or manual dispatch: three parallel jobs (`hoi4`, `imperator`, and `victoria3`), each checks out the requested tag, builds its edition with `scripts/build.py`, archives the `standardised-country-colours/` folder as `standardised-country-colours_<group>_<version>.zip`, and attaches the archive to the release |
+| [ github-release.yml ](https://github.com/hmlendea/standardised-country-colours/blob/master/.github/workflows/github-release.yml) | Publish the mod package | Runs on a published release or manual dispatch: four parallel jobs (`eu5`, `hoi4`, `imperator`, and `victoria3`), each checks out the requested tag, builds its edition with `scripts/build.py`, archives the `standardised-country-colours/` folder as `standardised-country-colours_<group>_<version>.zip`, and attaches the archive to the release |
 | [ steam-workshop-release.yml ](https://github.com/hmlendea/standardised-country-colours/blob/master/.github/workflows/steam-workshop-release.yml) | Publish the Steam Workshop items | Runs on a `v*.*.*` tag push or manual dispatch: three serial jobs (`hoi4`, `imperator`, and `victoria3`) check out the requested tag, build their editions with `scripts/build.py`, and upload the `out/<group>/standardised-country-colours/` folder to the matching Workshop item with the `thumbnail.png` preview image and a changenote linking to the GitHub release |
 | [ nexus-mods-release.yml ](https://github.com/hmlendea/standardised-country-colours/blob/master/.github/workflows/nexus-mods-release.yml) | Publish the Nexus Mods files | Runs on a `v*.*.*` tag push or manual dispatch: three parallel jobs (`hoi4`, `imperator`, and `victoria3`), each checks out the requested tag, builds its edition with `scripts/build.py`, archives the `standardised-country-colours/` folder, and uploads it to its Nexus Mods file (`8459265` for Hearts of Iron IV, `8454045` for Imperator: Rome, `8446233` for Victoria 3) with the tag as its version |
 
@@ -132,7 +139,7 @@ For the detailed description of how the application handles privacy and personal
 The build renders the mod folder into `out/<game>/standardised-country-colours/`, so the generated tree mirrors each game's directory layout. The folder is produced by `scripts/build.py` from the shared palette snapshot and the per-game configuration and artwork:
 
 ```bash
-python3 scripts/build.py --game victoria3 --game imperator --version 1.0.0
+python3 scripts/build.py --game eu5 --version 1.0.0
 ```
 
 The mod folder is build output and is not committed. The build is game-agnostic: each game edition under `scripts/games/` declares its own identity, mappings, and output layout, so further editions can be added without touching the shared engine.

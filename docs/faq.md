@@ -2,7 +2,7 @@
 
 ## What does this mod actually change?
 
-One key, `color`, on 164 country definitions per game. Nothing else.
+One key, `color`, on every mapped country definition per game. Nothing else.
 
 ## Will it break my save?
 
@@ -32,7 +32,7 @@ Flags are composed from `common/coat_of_arms` using their own `color1`–`color4
 
 Three possibilities, in order of likelihood:
 
-1. The country is not among the 164. Check [colour-mappings.md](./colour-mappings.md).
+1. The country is not among the mapped set. Check [colour-mappings.md](./colour-mappings.md).
 2. A conditional map-colour block is active, for example a communist Germany or a republican France. See [behaviour/map-colour-conflicts.md](./behaviour/map-colour-conflicts.md).
 3. The country is a subject and the `subject_map_color` rule lets it inherit its overlord's colour.
 
@@ -54,11 +54,11 @@ Yes. Follow [flows/colour-authoring.md](./flows/colour-authoring.md). The only h
 
 ## Is the mod on the Steam Workshop?
 
-Yes, as item `3845820843` for Hearts of Iron IV, item `3844790373` for Victoria 3, and item `3845414842` for Imperator: Rome; the launcher collects each into a playset like any other mod. The `steam-workshop-release.yml` workflow republishes each item on every `v*.*.*` tag, so the Workshop build tracks the GitHub release of the same tag.
+Yes, as item `3845820843` for Hearts of Iron IV, item `3845414842` for Imperator: Rome, and item `3844790373` for Victoria 3; the launcher collects each into a playset like any other mod. The `steam-workshop-release.yml` workflow republishes each item on every `v*.*.*` tag, so the Workshop build tracks the GitHub release of the same tag.
 
 ## Is the mod on Nexus Mods?
 
-Yes, as file `8459265` for Hearts of Iron IV, file `8446233` for Victoria 3, and file `8454045` for Imperator: Rome. The `nexus-mods-release.yml` workflow uploads each release archive to the matching file on every `v*.*.*` tag, alongside the Steam Workshop and GitHub release publications.
+Yes, as file `8459265` for Hearts of Iron IV, file `8454045` for Imperator: Rome, and file `8446233` for Victoria 3. The `nexus-mods-release.yml` workflow uploads each release archive to the matching file on every `v*.*.*` tag, alongside the Steam Workshop and GitHub release publications.
 
 ## How do I know a release is safe?
 

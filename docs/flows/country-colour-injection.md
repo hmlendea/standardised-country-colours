@@ -1,6 +1,6 @@
 # Flow: country colour injection
 
-This flow details the definition-injection pass, which is the entire mechanism by which the mod takes effect.
+This flow details the Victoria 3 definition-injection pass, which is the entire mechanism by which the Victoria 3 edition takes effect. Europa Universalis V, Hearts of Iron IV, and Imperator: Rome use their own whole-file or in-place colour override mechanisms.
 
 ## The mode table
 

@@ -2,13 +2,13 @@
 
 ## Purpose
 
-Assign one standardised map colour to each of 164 countries in Hearts of Iron IV, Imperator: Rome, and Victoria 3, applying the cross-game Standardised Country Colours palette so that the world map is legible and historically suggestive rather than a patchwork of near-identical hues.
+Assign one standardised map colour to each mapped country in Europa Universalis V, Hearts of Iron IV, Imperator: Rome, and Victoria 3, applying the cross-game Standardised Country Colours palette so that the world map is legible and historically suggestive rather than a patchwork of near-identical hues.
 
 ## Scope
 
 The repository owns exactly three things:
 
-1. the build inputs — the shared palette snapshot and the per-game configuration — that render a country-definition file injecting a `color` key into 164 vanilla country blocks per game;
+1. the build inputs — the shared palette snapshot and the per-game configuration — that render country colour overrides setting a `color` key on the mapped vanilla country blocks of each game;
 2. the launcher metadata that makes the built folder a discoverable mod for each game;
 3. the build, documentation, licence, and release workflows that render, package, and publish the folder.
 
@@ -18,7 +18,7 @@ The country-definition file and the metadata are rendered by `scripts/build.py` 
 
 | Changed | Detail |
 |---------|--------|
-| Country map colour | The `color` key of 164 country definitions |
+| Country map colour | The `color` key of every mapped country definition |
 | Nothing else | Tier, country type, cultures, capital, religion, regnal numbers, unit colours, flag definitions, coat of arms |
 
 ## What the mod deliberately does not change
