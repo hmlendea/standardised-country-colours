@@ -12,7 +12,7 @@ Current state, verified against the installed games (Victoria 3 `1.15.2`, launch
 
 | Metric | Value |
 |--------|-------|
-| Mapped country tags per game | Europa Universalis V: 90; Hearts of Iron IV: 143; Imperator: Rome: 67; Victoria 3: 164 |
+| Mapped country tags per game | Europa Universalis V: 89; Hearts of Iron IV: 143; Imperator: Rome: 67; Victoria 3: 164 |
 | Content files per game | Europa Universalis V: 27 complete regional files under `in_game/setup/countries/`; Hearts of Iron IV: `colors.txt` plus 41 per-country files; Imperator: Rome: 67 per-country files plus `countries.txt`; Victoria 3: 1 (`sc_country_colours.txt`) |
 | Tags defined by vanilla | Europa Universalis V: 2,353; Victoria 3: 835 |
 | Mapped tags present at the 1836 start (Victoria 3) | 64 |

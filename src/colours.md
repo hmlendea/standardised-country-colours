@@ -282,7 +282,7 @@
 | Pictonia             |                     | Total War: Rome II                                 | #4F360E        | #E4D9C7               |
 | Pisa                 |                     | Crusader Kings 2                                   | #C4C08C        | #FFFFFF               |
 | Peru                 |                     | Official flag                                      | #D91023        | #FFFFFF               |
-| Poland               |                     | Civilization 6                                     | #780001        | #E57574               |
+| Poland               |                     | Civilization 5                                     | #F50500        | #390000               |
 | Polynesia            |                     | Civilization 5                                     | #D95900        | #FFFF4B               |
 | Pontus               |                     | Total War: Rome                                    | #0A647D        | #A51414               |
 | Portugal             |                     | Official flag                                      | #006035        | #ED1C24               |
@@ -375,12 +375,12 @@
 | Uzbekistan           |                     | Official flag                                      | #008BAF        | #54BD06               |
 | Vandalia             |                     | Total War: Rome                                    | #734B28        | #000000               |
 | Vastergotland        |                     | Total War: Rome - Barbarian Invasion (Goths)       | #F74902        | #000000               |
-| Vatican              |                     | Total War: Medieval 2 (Papal States)               | #EFEFEF        | #DDB045               |
+| Vatican              | Papal States        | Total War: Medieval 2 (Papal States)               | #EFEFEF        | #DDB045               |
 | Vladimir             |                     | Crusader Kings 2                                   | #579032        | #FFFFFF               |
 | Venezuela            |                     | eRepublik (Old UI)                                 | #CB7BD2        | #000000               |
 | Venice               | Veneto              | Total War: Medieval 2                              | #790303        | #DDB045               |
 | Veraguas             |                     | Official flag                                      | #0F47AF        | #FFFFFF               |
-| Vietnam              |                     | Civilization 6                                     | #F7D801        | #750073               |
+| Vietnam              | Dai Viet            | Civilization 6                                 | #F7D801        | #750073               |
 | Volga Bulgaria       |                     | Crusader Kings 2                                   | #5E5346        | #FFFFFF               |
 | Volga Germany        |                     | Hearts of Iron 4                                   | #999999        | #595959               |
 | Volgograd            |                     | Official flag                                      | #FE0000        | #000184               |
@@ -445,7 +445,7 @@
 | Iroquois             | Haudenosaunee       | Official flag                                      | #593EB6        | #FFFFFF               |
 | Italy                |                     | Crusader Kings 2                                   | #F4E3A0        | #FFFFFF               |
 | Japan                |                     | Civilization 6                                     | #F9F9F9        | #780001               |
-| Korea                |                     | Civilization 5                                     | #1B2160        | #FF0000               |
+| Korea                | Goryeo              | Civilization 5                                 | #1B2160        | #FF0000               |
 | Lithuania            |                     | Crusader Kings 2                                   | #5A0A00        | #FFFFFF               |
 | Macedonia            |                     | Total War: Rome - Alexander                        | #9A20FF        | #FFCC3F               |
 | Macedonia            |                     | Total War: Rome - Europa Barbarorum                | #280000        | #280000               |
@@ -458,7 +458,7 @@
 | Norway               |                     | Civilization 6                                     | #012A6C        | #CA1415               |
 | Persia               | Iran                | Civilization 5                                     | #B10803        | #F5E637               |
 | Persia               | Iran                | Crusader Kings 2                                   | #97E018        | #FFFFFF               |
-| Poland               |                     | Civilization 5                                     | #F50500        | #390000               |
+| Poland               |                     | Civilization 6                                     | #780001        | #E57574               |
 | Poland               |                     | Crusader Kings 2                                   | #961717        | #C80000               |
 | Portugal             |                     | Civilization 4: Beyond the Sword                   | #004500        | #C7483D               |
 | Portugal             |                     | Civilization 5                                     | #FFFFFF        | #04147D               |

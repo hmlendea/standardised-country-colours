@@ -1,6 +1,6 @@
 # Colour mappings
 
-Every shipped mapping in all four editions, with the vanilla value it replaces. Europa Universalis V rewrites 90 tags across 27 complete regional files under `in_game/setup/countries/` (`out/eu5/`); Hearts of Iron IV rewrites 143 entries across `common/countries/colors.txt` and 41 per-country files (`out/hoi4/`); Imperator: Rome rewrites 67 per-country files under `setup/countries/` (`out/imperator/`); Victoria 3 renders 164 `INJECT:` blocks into `common/country_definitions/sc_country_colours.txt` (inside `out/vic3/`), alphabetical by tag.
+Every shipped mapping in all four editions, with the vanilla value it replaces. Europa Universalis V rewrites 89 tags across 27 complete regional files under `in_game/setup/countries/` (`out/eu5/`); Hearts of Iron IV rewrites 143 entries across `common/countries/colors.txt` and 41 per-country files (`out/hoi4/`); Imperator: Rome rewrites 67 per-country files under `setup/countries/` (`out/imperator/`); Victoria 3 renders 164 `INJECT:` blocks into `common/country_definitions/sc_country_colours.txt` (inside `out/vic3/`), alphabetical by tag.
 
 ## Column reference
 
@@ -21,7 +21,7 @@ The four editions reach a country differently. Europa Universalis V reads whole 
 
 | Edition | Country keys in vanilla | Shipped tags | Palette rows used |
 |---------|-------------------------|--------------|-------------------|
-| Europa Universalis V | 2,353 definitions | 90 | 90 |
+| Europa Universalis V | 2,353 definitions | 89 | 89 |
 | Hearts of Iron IV | 364 tags | 143 | 133 |
 | Imperator: Rome | 598 tags | 67 | 67 |
 | Victoria 3 | 835 definitions | 164 | 162 |
@@ -486,7 +486,6 @@ Every mapped tag lives in a regional file whose complete body is shipped, with o
 | `JAP` | Japan | — | `#FFFFFF` | `#CB9D89` | Civilization 5 | `east_asia.txt` |
 | `JNG` | Junagarh | Junagadh | `#01411C` | `#C8E5ED` | Official flag | `india.txt` |
 | `KHM` | Khmer | — | `#750073` | `—` | Civilization 6 | `south_east_asia.txt` |
-| `KNG` | Kongo | — | `#F7D801` | `#8962BE` | Civilization 6 | `west_africa.txt` |
 | `KOJ` | Jerusalem | — | `#EFEFEF` | `—` | Total War: Medieval 2 - Kingdoms | `crescent.txt` |
 | `KUR` | Courland | — | `#B50023` | `#3A7149` | Official flag | `baltics.txt` |
 | `LIT` | Lithuania | — | `#0C1EC8` | `—` | Total War: Medieval 2 - Kingdoms | `baltics.txt` |
