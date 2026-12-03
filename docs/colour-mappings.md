@@ -57,7 +57,7 @@ Lifecycle distribution: 63 start-only, 32 formable-only, 11 both, 57 neither.
 | `BAD` | Baden | — | `#E2001A` | `#76E5D7` | Official flag | start |
 | `BAH` | Bahamas | — | `#00778B` | `#00778C` | Official flag | release only |
 | `BAV` | Bavaria | — | `#0098D4` | `#79AFEB` | Official flag | start |
-| `BEL` | Belgium | — | `#7D9A40` | `#EBC87F` | eRepublik (Old UI) | start |
+| `BEL` | Belgium | — | `#9DC06F` | `#EBC87F` | Total War: Rome II | start |
 | `BEN` | Benin | — | `#0B54B3` | `#6EAD81` | Europa Universalis 5 | start |
 | `BHT` | India | — | `#128807` | `#68447C` | Civilization 5 | formable |
 | `BHU` | Bhutan | — | `#FFCD00` | `#5DB44C` | Official flag | start |
@@ -223,7 +223,7 @@ Lifecycle distribution: 63 start-only, 32 formable-only, 11 both, 57 neither.
 | `BAH` | Bahamas | — | `#00778B` | `#CCFFCC` | Official flag | `Bahamas.txt` |
 | `BAN` | Bangladesh | — | `#006747` | `#CCCC00` | Official flag | `Bangladesh.txt` |
 | `BAY` | Bavaria | — | `#0098D4` | `#E9E7F6` | Official flag | `colors.txt` |
-| `BEL` | Belgium | — | `#7D9A40` | `#C1AB08` | eRepublik (Old UI) | `colors.txt` |
+| `BEL` | Belgium | — | `#9DC06F` | `#C1AB08` | Total War: Rome II | `colors.txt` |
 | `BHU` | Bhutan | — | `#FFCD00` | `#AC7A58` | Official flag | `colors.txt` |
 | `BLR` | Belarus | — | `#CE1720` | `#B4DCBE` | Official flag | `colors.txt` |
 | `BLZ` | Belize | — | `#171696` | `#00CCCC` | Official flag | `Belize.txt` |

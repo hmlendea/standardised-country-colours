@@ -61,7 +61,7 @@
 | Bastarnia            |                                  | Total War: Rome II                                 | #743734        | #E6D8CB               |
 | Bavaria              |                                  | Official flag                                      | #0098D4        | #FFFFFF               |
 | Belarus              |                                  | Official flag                                      | #CE1720        | #007C30               |
-| Belgium              |                                  | eRepublik (Old UI)                                 | #7D9A40        | #000000               |
+| Belgium              | Belgae, Belgia                   | Total War: Rome II                                 | #9DC06F        | #AB6F00               |
 | Belize               |                                  | Official flag                                      | #171696        | #D90F19               |
 | Benin                | Dahomey                          | Europa Universalis 5                               | #0B54B3        | #851418               |
 | Berberia             |                                  | Total War: Rome - Barbarian Invasion               | #9FBF73        | #FFFFFF               |
