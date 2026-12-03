@@ -11,6 +11,40 @@ on:
         required: true
 
 jobs:
+  eu5:
+    name: Europa Universalis V
+    runs-on: ubuntu-latest
+
+    env:
+      VERSION: ${{ inputs.tag || github.ref_name }}
+
+    steps:
+    - uses: actions/checkout@v7
+      with:
+        ref: ${{ env.VERSION }}
+
+    - name: Build the mod
+      run: |
+        python3 scripts/build.py --game eu5 --version "${VERSION#v}"
+
+    - name: Build the release archive
+      run: |
+        cd out/eu5
+        zip -r "${GITHUB_WORKSPACE}/release-eu5.zip" "standardised-country-colours/"
+
+    - name: Upload to Nexus Mods
+      uses: Nexus-Mods/upload-action@v1.0.0-beta.11
+      with:
+        api_key: ${{ secrets.NEXUSMODS_API_KEY }}
+        file_id: 8512551
+        filename: release-eu5.zip
+        display_name: standardised-country-colours-eu5.zip
+        version: ${{env.VERSION}}
+        description: "Changelog: https://github.com/hmlendea/standardised-country-colours/releases/${{env.VERSION}}"
+        category: main
+        archive_existing_version: true
+        update_mod_version: true
+
   hoi4:
     name: Hearts of Iron IV
     runs-on: ubuntu-latest

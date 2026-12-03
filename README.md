@@ -74,12 +74,12 @@ The mod is published for Europa Universalis V, Hearts of Iron IV, Imperator: Rom
 
 | Game | Steam Workshop | Nexus Mods |
 |------|----------------|------------|
-| Europa Universalis V | Not yet published | Not yet published |
+| Europa Universalis V | Not yet published | [25](https://nexusmods.com/europauniversalisv/mods/25) |
 | Hearts of Iron IV | [3845820843](https://steamcommunity.com/sharedfiles/filedetails/?id=3845820843) | [183](https://nexusmods.com/heartsofironiv/mods/183) |
 | Imperator: Rome | [3845414842](https://steamcommunity.com/sharedfiles/filedetails/?id=3845414842) | [36](https://nexusmods.com/imperatorrome/mods/36) |
 | Victoria 3 | [3844790373](https://steamcommunity.com/sharedfiles/filedetails/?id=3844790373) | [54](https://nexusmods.com/victoria3/mods/54) |
 
-Europa Universalis V is published on GitHub only for now; its archive `standardised-country-colours_eu5_<version>.zip` is attached to each release.
+Europa Universalis V is published on GitHub and Nexus Mods; its archive `standardised-country-colours_eu5_<version>.zip` is attached to each release and uploaded to Nexus Mods file `8512551`.
 
 ### Manual Installation
 
@@ -132,7 +132,7 @@ For the detailed description of how the application handles privacy and personal
 |----------|---------|--------------|
 | [ github-release.yml ](https://github.com/hmlendea/standardised-country-colours/blob/master/.github/workflows/github-release.yml) | Publish the mod package | Runs on a published release or manual dispatch: four parallel jobs (`eu5`, `hoi4`, `imperator`, and `victoria3`), each checks out the requested tag, builds its edition with `scripts/build.py`, archives the `standardised-country-colours/` folder as `standardised-country-colours_<group>_<version>.zip`, and attaches the archive to the release |
 | [ steam-workshop-release.yml ](https://github.com/hmlendea/standardised-country-colours/blob/master/.github/workflows/steam-workshop-release.yml) | Publish the Steam Workshop items | Runs on a `v*.*.*` tag push or manual dispatch: three serial jobs (`hoi4`, `imperator`, and `victoria3`) check out the requested tag, build their editions with `scripts/build.py`, and upload the `out/<group>/standardised-country-colours/` folder to the matching Workshop item with the `thumbnail.png` preview image and a changenote linking to the GitHub release |
-| [ nexus-mods-release.yml ](https://github.com/hmlendea/standardised-country-colours/blob/master/.github/workflows/nexus-mods-release.yml) | Publish the Nexus Mods files | Runs on a `v*.*.*` tag push or manual dispatch: three parallel jobs (`hoi4`, `imperator`, and `victoria3`), each checks out the requested tag, builds its edition with `scripts/build.py`, archives the `standardised-country-colours/` folder, and uploads it to its Nexus Mods file (`8459265` for Hearts of Iron IV, `8454045` for Imperator: Rome, `8446233` for Victoria 3) with the tag as its version |
+| [ nexus-mods-release.yml ](https://github.com/hmlendea/standardised-country-colours/blob/master/.github/workflows/nexus-mods-release.yml) | Publish the Nexus Mods files | Runs on a `v*.*.*` tag push or manual dispatch: four parallel jobs (`eu5`, `hoi4`, `imperator`, and `victoria3`), each checks out the requested tag, builds its edition with `scripts/build.py`, archives the `standardised-country-colours/` folder, and uploads it to its Nexus Mods file (`8512551` for Europa Universalis V, `8459265` for Hearts of Iron IV, `8454045` for Imperator: Rome, `8446233` for Victoria 3) with the tag as its version |
 
 ## 🗂️ Project Structure
 

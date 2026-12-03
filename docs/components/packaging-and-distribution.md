@@ -92,7 +92,7 @@ The upload reads `STEAM_USERNAME`, `STEAM_PASSWORD`, and `STEAM_2FA_SEED` from r
 | Build the release archive | `zip -r` | Produces `release-<game>.zip` containing the mod folder |
 | Upload to Nexus Mods | `Nexus-Mods/upload-action@v1.0.0-beta.11` | Publishes to the matching Nexus Mods file, sets the tag as the version, archives the previous version |
 
-The workflow defines three jobs, `hoi4`, `imperator`, and `victoria3`. Hearts of Iron IV publishes to file `8459265`; Imperator: Rome publishes to file `8454045`; Victoria 3 publishes to file `8446233`.
+The workflow defines four jobs, `eu5`, `hoi4`, `imperator`, and `victoria3`. Europa Universalis V publishes to file `8512551`; Hearts of Iron IV publishes to file `8459265`; Imperator: Rome publishes to file `8454045`; Victoria 3 publishes to file `8446233`.
 
 `VERSION` resolves to `${{ inputs.tag || github.ref_name }}` so a manual run publishes the requested tag.
 

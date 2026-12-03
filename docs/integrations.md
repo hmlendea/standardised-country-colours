@@ -83,13 +83,13 @@ Integrated through `.github/workflows/steam-workshop-release.yml`. The workflow 
 
 ## Nexus Mods
 
-Integrated through `.github/workflows/nexus-mods-release.yml`. The workflow builds and archives each edition, then uploads it to Nexus Mods file `8459265` (Hearts of Iron IV), `8454045` (Imperator: Rome), and `8446233` (Victoria 3) through `Nexus-Mods/upload-action@v1.0.0-beta.11`.
+Integrated through `.github/workflows/nexus-mods-release.yml`. The workflow builds and archives each edition, then uploads it to Nexus Mods file `8512551` (Europa Universalis V), `8459265` (Hearts of Iron IV), `8454045` (Imperator: Rome), and `8446233` (Victoria 3) through `Nexus-Mods/upload-action@v1.0.0-beta.11`.
 
 | Contract | Invariant |
 |----------|-----------|
 | Trigger | `v*.*.*` tag push, or manual dispatch with a tag |
 | Version | The pushed or supplied tag, referenced directly as `${{ env.VERSION }}` |
-| Archive | `release-vic3.zip` or `release-imperator.zip` wrapping the mod folder, published as `standardised-country-colours-<game>.zip` |
+| Archive | `release-eu5.zip`, `release-vic3.zip`, or `release-imperator.zip` wrapping the mod folder, published as `standardised-country-colours-<game>.zip` |
 | Secret | `NEXUSMODS_API_KEY`, read from repository secrets and never exposed |
 | Description | A link to the GitHub release of the same tag |
 

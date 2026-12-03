@@ -39,7 +39,7 @@ Each invariant is a property that must hold for the mod to behave correctly, wit
 | R4 | The workflow declares `contents: write` | Permissions block inspection |
 | R5 | The Workshop uploads point at the built mod folders | Upload steps use `out/<group>/standardised-country-colours/` |
 | R6 | The Workshop uploads set the preview image explicitly | Upload steps declare `icon: "out/<group>/standardised-country-colours/thumbnail.png"` |
-| R7 | The Nexus Mods uploads use file ids `8459265` (Hearts of Iron IV), `8454045` (Imperator: Rome), and `8446233` (Victoria 3) and version `${{ env.VERSION }}` | Upload step inspection |
+| R7 | The Nexus Mods uploads use file ids `8512551` (Europa Universalis V), `8459265` (Hearts of Iron IV), `8454045` (Imperator: Rome), and `8446233` (Victoria 3) and version `${{ env.VERSION }}` | Upload step inspection |
 | R8 | Every release workflow builds each edition before archiving it | Each workflow runs `python3 scripts/build.py --game <game> --version` for both editions with the tag version and archives the freshly built `out/<game>/standardised-country-colours` |
 | R9 | The archived folder is the build output, not a committed tree | The repository tracks no `standardised-country-colours/` path |
 ## Behavioural invariants
