@@ -58,7 +58,7 @@ Lifecycle distribution: 63 start-only, 32 formable-only, 11 both, 57 neither.
 | `BAH` | Bahamas | — | `#00778B` | `#00778C` | Official flag | release only |
 | `BAV` | Bavaria | — | `#0098D4` | `#79AFEB` | Official flag | start |
 | `BEL` | Belgium | — | `#7D9A40` | `#EBC87F` | eRepublik (Old UI) | start |
-| `BEN` | Benin | — | `#008751` | `#6EAD81` | Official flag | start |
+| `BEN` | Benin | — | `#0B54B3` | `#6EAD81` | Europa Universalis 5 | start |
 | `BHT` | India | — | `#128807` | `#68447C` | Civilization 5 | formable |
 | `BHU` | Bhutan | — | `#FFCD00` | `#5DB44C` | Official flag | start |
 | `BOH` | Bohemia | Czechia | `#00ab93` | `#A18B28` | Age of Empires II HD (Teal) | release only |
@@ -246,7 +246,7 @@ Lifecycle distribution: 63 start-only, 32 formable-only, 11 both, 57 neither.
 | `CRI` | Crimea | — | `#00A3DD` | `#FF5050` | Official flag (Crimean Tatar People) | `colors.txt` |
 | `CRO` | Croatia | — | `#867ACC` | `#E646B4` | eRepublik (Old UI) | `colors.txt` |
 | `CYP` | Cyprus | — | `#F6D27C` | `#FFCC00` | Total War: Rome II | `Cyprus.txt` |
-| `DAH` | Benin | — | `#008751` | `#0033CC` | Official flag | `Dahomey.txt` |
+| `DAH` | Benin | Dahomey | `#0B54B3` | `#0033CC` | Europa Universalis 5 | `Dahomey.txt` |
 | `DDR` | Germany | — | `#B3B2B8` | `#6A645F` | Civilization 5 | `East Germany.txt` |
 | `DEN` | Denmark | — | `#C8102E` | `#99745D` | Official flag | `colors.txt` |
 | `DJI` | Djibouti | — | `#6AB2E7` | `#006699` | Official flag | `Djibouti.txt` |
@@ -447,7 +447,7 @@ Every mapped tag lives in a regional file whose complete body is shipped, with o
 | `ATU` | Asturias | — | `#0066FF` | `—` | Official flag | `iberia.txt` |
 | `BDE` | Baden | — | `#E2001A` | `#A9A1DA` | Official flag | `south_germany.txt` |
 | `BEI` | Brunei | — | `#F7E017` | `#FDF2B4` | Official flag | `indonesia.txt` |
-| `BEN` | Benin | — | `#008751` | `#0BC540` | Official flag | `west_africa.txt` |
+| `BEN` | Benin | — | `#0B54B3` | `#0BC540` | Europa Universalis 5 | `west_africa.txt` |
 | `BOH` | Bohemia | Czechia | `#00ab93` | `#9FA9AD` | Age of Empires II HD (Teal) | `south_germany.txt` |
 | `BOS` | Bosnia | — | `#002395` | `—` | Official flag | `balkans.txt` |
 | `BRI` | Brittany | — | `#FFFFFF` | `#444C9A` | Official flag | `france.txt` |
