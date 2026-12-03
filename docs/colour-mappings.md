@@ -1,6 +1,6 @@
 # Colour mappings
 
-Every shipped mapping in all four editions, with the vanilla value it replaces. Europa Universalis V rewrites 79 tags across 26 complete regional files under `in_game/setup/countries/` (`out/eu5/`); Hearts of Iron IV rewrites 143 entries across `common/countries/colors.txt` and 41 per-country files (`out/hoi4/`); Imperator: Rome rewrites 67 per-country files under `setup/countries/` (`out/imperator/`); Victoria 3 renders 164 `INJECT:` blocks into `common/country_definitions/sc_country_colours.txt` (inside `out/vic3/`), alphabetical by tag.
+Every shipped mapping in all four editions, with the vanilla value it replaces. Europa Universalis V rewrites 90 tags across 27 complete regional files under `in_game/setup/countries/` (`out/eu5/`); Hearts of Iron IV rewrites 143 entries across `common/countries/colors.txt` and 41 per-country files (`out/hoi4/`); Imperator: Rome rewrites 67 per-country files under `setup/countries/` (`out/imperator/`); Victoria 3 renders 164 `INJECT:` blocks into `common/country_definitions/sc_country_colours.txt` (inside `out/vic3/`), alphabetical by tag.
 
 ## Column reference
 
@@ -21,7 +21,7 @@ The four editions reach a country differently. Europa Universalis V reads whole 
 
 | Edition | Country keys in vanilla | Shipped tags | Palette rows used |
 |---------|-------------------------|--------------|-------------------|
-| Europa Universalis V | 2,353 definitions | 79 | 79 |
+| Europa Universalis V | 2,353 definitions | 90 | 90 |
 | Hearts of Iron IV | 364 tags | 143 | 133 |
 | Imperator: Rome | 598 tags | 67 | 67 |
 | Victoria 3 | 835 definitions | 164 | 162 |
@@ -363,6 +363,9 @@ Seven mappings are no-ops against vanilla because the palette value came from th
 | `ARS` | Arachosia | — | `#4A484B` | `#0D7C41` | Total War: Rome II | `bactria/arachosia.txt` |
 | `ATH` | Athens | — | `#6386A4` | `#138BF4` | Total War: Rome II | `greece/athens.txt` |
 | `AVN` | Arvernia | — | `#24412D` | `#0B0C96` | Total War: Rome II | `gaul/arverni.txt` |
+| `BYZ` | Byzantium | Eastern Roman Empire | `#460076` | `#79358C` | Civilization 5 (Rome) | `balkans.txt` |
+| `CAS` | Castile | Castille | `#F3D117` | `#EB8F0E` | Crusader Kings 2 | `iberia.txt` |
+| `CUA` | Charrua | Charrúa | `#CC7A00` | `#AF7E00` | Hearts of Iron 4 | `chaco.txt` |
 | `AXM` | Aksum | Axum | `#857456` | `#27821B` | Total War: Rome II | `africa/aksum.txt` |
 | `BAC` | Bactria | Baktria | `#2B4E84` | `#D0183A` | Total War: Rome II | `bactria/bactria.txt` |
 | `BIT` | Bithynia | — | `#95A4BB` | `#75B9EA` | Total War: Rome II | `anatolia/bithynia.txt` |
@@ -454,6 +457,8 @@ Every mapped tag lives in a regional file whose complete body is shipped, with o
 | `BUL` | Bulgaria | — | `#715865` | `#D77A6E` | Crusader Kings 2 | `balkans.txt` |
 | `BUR` | Burgundy | — | `#860025` | `#991048` | Crusader Kings 2 | `france.txt` |
 | `BUU` | Burundi | — | `#C8102E` | `#ADD60F` | Official flag | `east_africa.txt` |
+| `BYZ` | Byzantium | Eastern Roman Empire | `#460076` | `#79358C` | Civilization 5 (Rome) | `balkans.txt` |
+| `CAS` | Castile | Castille | `#F3D117` | `#EB8F0E` | Crusader Kings 2 | `iberia.txt` |
 | `CHI` | China | — | `#EE1C25` | `#D4C70B` | Official flag (PRC) | `east_asia.txt` |
 | `CIR` | Circassia | Adygea | `#296912` | `#855229` | Official flag | `caucasus.txt` |
 | `CNN` | Connacht | — | `#0C1C8D` | `#1E8F73` | Official flag | `british_isles.txt` |
@@ -462,6 +467,7 @@ Every mapped tag lives in a regional file whose complete body is shipped, with o
 | `CRI` | Crimea | — | `#00A3DD` | `#6191ED` | Official flag (Crimean Tatar People) | `steppes.txt` |
 | `CRN` | Cornwall | — | `#943515` | `#5F1900` | Total War: Rome II | `british_isles.txt` |
 | `CRO` | Croatia | — | `#867ACC` | `—` | eRepublik (Old UI) | `balkans.txt` |
+| `CUA` | Charrua | Charrúa | `#CC7A00` | `#AF7E00` | Hearts of Iron 4 | `chaco.txt` |
 | `CYP` | Cyprus | — | `#F6D27C` | `—` | Total War: Rome II | `anatolia.txt` |
 | `DAN` | Denmark | — | `#C8102E` | `—` | Official flag | `_scandinavia.txt` |
 | `ENG` | England | — | `#6D0200` | `—` | Civilization 5 | `british_isles.txt` |
@@ -478,10 +484,13 @@ Every mapped tag lives in a regional file whose complete body is shipped, with o
 | `HAB` | Austria | — | `#FFFFFF` | `#C54940` | Official flag | `south_germany.txt` |
 | `HUN` | Hungary | — | `#EA5946` | `—` | Total War: Medieval 2 | `carpathia.txt` |
 | `JAP` | Japan | — | `#FFFFFF` | `#CB9D89` | Civilization 5 | `east_asia.txt` |
+| `JNG` | Junagarh | Junagadh | `#01411C` | `#C8E5ED` | Official flag | `india.txt` |
 | `KHM` | Khmer | — | `#750073` | `—` | Civilization 6 | `south_east_asia.txt` |
+| `KNG` | Kongo | — | `#F7D801` | `#8962BE` | Civilization 6 | `west_africa.txt` |
 | `KOJ` | Jerusalem | — | `#EFEFEF` | `—` | Total War: Medieval 2 - Kingdoms | `crescent.txt` |
 | `KUR` | Courland | — | `#B50023` | `#3A7149` | Official flag | `baltics.txt` |
 | `LIT` | Lithuania | — | `#0C1EC8` | `—` | Total War: Medieval 2 - Kingdoms | `baltics.txt` |
+| `LON` | León | Leon | `#FD9E33` | `#630E57` | Crusader Kings 2 | `iberia.txt` |
 | `LUX` | Luxembourg | — | `#00A3E0` | `#2EBB46` | Official flag | `lowlands.txt` |
 | `MAL` | Mali | — | `#780001` | `#3D7D23` | Civilization 6 | `west_africa.txt` |
 | `MAM` | Egypt | — | `#FFFF2B` | `—` | Civilization 4 | `egypt.txt` |
@@ -491,6 +500,7 @@ Every mapped tag lives in a regional file whose complete body is shipped, with o
 | `MPC` | Mapuche | — | `#004FCE` | `#59648F` | Civilization 6 | `chaco.txt` |
 | `MVA` | Moravia | — | `#9E6624` | `—` | Crusader Kings 2 | `south_germany.txt` |
 | `NAP` | Naples | — | `#FEDA00` | `—` | Official flag | `italy.txt` |
+| `NAV` | Navarre | Navarra | `#967805` | `#940A00` | Crusader Kings 2 | `iberia.txt` |
 | `NOR` | Norway | — | `#80241A` | `—` | Total War: Medieval 2 - Kingdoms | `_scandinavia.txt` |
 | `NRM` | Normandy | — | `#D70000` | `#2163D1` | Total War: Medieval 2 | `france.txt` |
 | `PAP` | Rome | — | `#8E001C` | `—` | Official flag | `italy.txt` |
@@ -504,16 +514,20 @@ Every mapped tag lives in a regional file whose complete body is shipped, with o
 | `SIC` | Sicily | — | `#464646` | `—` | Total War: Medieval 2 | `italy.txt` |
 | `SMO` | Smolensk | — | `#FF241C` | `—` | Official flag | `russia.txt` |
 | `SON` | Songhai | — | `#D69113` | `—` | Civilization 5 | `west_africa.txt` |
+| `STG` | St. Gallen | St Gallen | `#009944` | `#73684C` | Official flag | `south_germany.txt` |
 | `SWE` | Sweden | — | `#005293` | `—` | Official flag | `_scandinavia.txt` |
 | `SWI` | Switzerland | — | `#DA291C` | `—` | Official flag | `south_germany.txt` |
+| `TIM` | Timurid | Timurid Empire | `#000000` | `#D50027` | Total War: Medieval 2 | `east_asia.txt` |
 | `TRA` | Transylvania | — | `#1B4B8B` | `#7F1C5F` | Official flag | `carpathia.txt` |
 | `TRE` | Trebizond | — | `#AA1E13` | `#6FCFB1` | Official flag (Empire of Trebizond) | `anatolia.txt` |
+| `TUR` | Ottomans | Turkey | `#237806` | `#7ECB78` | Total War: Medieval 2 | `anatolia.txt` |
 | `VEN` | Venice | — | `#790303` | `#913B3A` | Total War: Medieval 2 | `italy.txt` |
 | `VLR` | Vladimir | — | `#579032` | `—` | Crusader Kings 2 | `russia.txt` |
 | `WAL` | Wallachia | Romania | `#FCD116` | `—` | Official flag | `carpathia.txt` |
 | `WLS` | Wales | — | `#2BA224` | `#FB00FF` | Total War: Medieval 2 - Kingdoms | `british_isles.txt` |
+| `ZUR` | Zürich | Zurich | `#0093DD` | `#1F8CCD` | Official flag | `south_germany.txt` |
 
-Europa Universalis V localises `CIR` as "Circassia" (palette row `Adygea`), `BOH` as "Bohemia" (palette row `Czechia`), and `WAL` as "Wallachia" (palette row `Romania`). Some vanilla colours are defined through a named-colour reference (`color = map_danish`) rather than an inline `rgb` or `hsv` block, and the Vanilla colour column resolves those references; a handful resolve to none and are shown as `—`.
+Europa Universalis V localises `BOH` as "Bohemia" (palette row `Czechia`), `BYZ` as "Byzantium" (palette row `Eastern Roman Empire`), `CAS` as "Castile" (palette row `Castille`), `CIR` as "Circassia" (palette row `Adygea`), `CUA` as "Charrua" (palette row `Charrúa`), `JNG` as "Junagarh" (palette row `Junagadh`), `LON` as "León" (palette row `Leon`), `NAV` as "Navarre" (palette row `Navarra`), `STG` as "St. Gallen" (palette row `St Gallen`), `TIM` as "Timurid" (palette row `Timurid Empire`), `TUR` as "Ottomans" (palette row `Turkey`), and `WAL` as "Wallachia" (palette row `Romania`). Some vanilla colours are defined through a named-colour reference (`color = map_danish`) rather than an inline `rgb` or `hsv` block, and the Vanilla colour column resolves those references; a handful resolve to none and are shown as `—`.
 
 ## Palette entries with no matching tag
 

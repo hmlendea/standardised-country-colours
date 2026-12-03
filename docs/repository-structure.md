@@ -85,7 +85,7 @@ The mod folder is not tracked. It exists only as build output, so the repository
 | `src/colours.md` | 487 | The shared palette snapshot the build reads |
 | `src/icon.png` | — | Shared Workshop artwork input, 1254x1254 RGB |
 | `src/preview.png` | — | Shared launcher artwork input, 1683x934 RGB |
-| `vanilla/eu5/setup/countries/<region>.txt` | — | The 26 vendored vanilla regional country files the Europa Universalis V build rewrites |
+| `vanilla/eu5/setup/countries/<region>.txt` | — | The 27 vendored vanilla regional country files the Europa Universalis V build rewrites |
 | `vanilla/imperator/setup/countries/<group>/<tag>.txt` | — | The 30 vendored vanilla country files the Imperator build overrides |
 | `vanilla/imperator/setup/countries/countries.txt` | 682 | The vendored vanilla tag index, preserved verbatim in the build |
 | `.gitignore` | 8 | Excludes archives, the build output, and transient files |

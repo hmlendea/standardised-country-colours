@@ -1,6 +1,6 @@
 # Component: mod content
 
-The mod content is the build's entire product: one colour artefact per game edition. Europa Universalis V receives 26 complete regional `in_game/setup/countries/` files carrying 79 rewritten tags; Hearts of Iron IV receives a rewritten `common/countries/colors.txt` plus 41 per-country files; Imperator: Rome receives 67 per-country `setup/countries/` files; Victoria 3 receives a single country-definition file carrying 164 injections.
+The mod content is the build's entire product: one colour artefact per game edition. Europa Universalis V receives 27 complete regional `in_game/setup/countries/` files carrying 90 rewritten tags; Hearts of Iron IV receives a rewritten `common/countries/colors.txt` plus 41 per-country files; Imperator: Rome receives 67 per-country `setup/countries/` files; Victoria 3 receives a single country-definition file carrying 164 injections.
 
 ## Location
 
