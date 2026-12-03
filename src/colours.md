@@ -163,7 +163,7 @@
 | Czechia              | Bohemia, Boihaemia, Boii         | Age of Empires II HD (Teal)                        | #00ab93        | #FFFFFF               |
 | Dacia                |                                  | Total War: Rome                                    | #734B28        | #000000               |
 | Dahae                |                                  | Total War: Rome II                                 | #64964F        | #DB9124               |
-| Dalmatia             |                                  | Total War: Rome II                                 | #C2CEC4        | #BD6261               |
+| Dalmatia             | Delmatia                         | Total War: Rome II                                 | #C2CEC4        | #BD6261               |
 | Daorsia              |                                  | Total War: Rome II                                 | #A67E41        | #EBD8C7               |
 | Daylam               |                                  | Crusader Kings 2                                   | #467D93        | #FFFFFF               |
 | Deheubarth           |                                  | Europa Universalis 5                               | #A38531        | #616161               |
@@ -240,6 +240,7 @@
 | Jämtland             |                                  | Official coat of arms                              | #003D8F        | #FFFFFF               |
 | Japan                |                                  | Civilization 5                                     | #FFFFFF        | #B80000               |
 | Jerusalem            |                                  | Total War: Medieval 2 - Kingdoms                   | #EFEFEF        | #B79854               |
+| Jordan               | Nabataea                         | Total War: Rome II (Nabataea)                      | #A05142        | #503723               |
 | Junagadh             |                                  | Official flag                                      | #01411C        | #F02C2D               |
 | Kalmykia             |                                  | Official flag                                      | #FFC72C        | #009CDD               |
 | Kansas               |                                  | Official flag                                      | #EF483F        | #0283C0               |
@@ -287,7 +288,6 @@
 | Montenegro           |                                  | eRepublik (Old UI)                                 | #CAA030        | #000000               |
 | Morocco              |                                  | Civilization 5                                     | #910200        | #28B350               |
 | Myanmar              | Burma                            | Official Flag                                      | #34B233        | #FECB00               |
-| Nabataea             |                                  | Total War: Rome II                                 | #A05142        | #503723               |
 | Namibia              |                                  | Official flag                                      | #002F6C        | #009A44               |
 | Naples               |                                  | Official flag                                      | #FEDA00        | #E50005               |
 | Navarra              |                                  | Crusader Kings 2                                   | #967805        | #FFFFFF               |
@@ -311,7 +311,6 @@
 | Outremer             |                                  | Crusader Kings 2                                   | #B4B4B4        | #FFFFFF               |
 | Pakistan             |                                  | Official flag                                      | #01411C        | #FFFFFF               |
 | Palau                |                                  | Official flag                                      | #0099FF        | #FFFF00               |
-| Palmyra              |                                  | Total War: Rome II - Imperator Augustus            | #FBB517        | #E6DCC8               |
 | Paraguay             |                                  | eRepublik (Old UI)                                 | #241265        | #000000               |
 | Paris                | Parisia                          | Official flag                                      | #000C5C        | #CC0000               |
 | Pechenegs            |                                  | Crusader Kings 2                                   | #AD962B        | #008080               |
@@ -334,7 +333,7 @@
 | Romania              | Wallachia                        | Official flag                                      | #FCD116        | #002B7F               |
 | Rome                 |                                  | Official flag                                      | #8E001C        | #FFB300               |
 | Roxolania            |                                  | Total War: Rome - Barbarian Invasion               | #3335C2        | #0FD7FF               |
-| Rugia                |                                  | Total War: Rome II                                 | #866846        | #E4D9C7               |
+| Rügen                | Rugia                            | Total War: Rome II                                 | #866846        | #E4D9C7               |
 | Russia               |                                  | Civilization 5                                     | #EFB400        | #000000               |
 | Saba                 |                                  | Total War: Rome II - Imperator Augustus            | #79A568        | #EBD8C7               |
 | Sagartia             |                                  | Total War: Rome II                                 | #526B6F        | #EBD8C7               |
@@ -380,6 +379,7 @@
 | Sweden               |                                  | Civilization 5                                     | #0808A6        | #F9F703               |
 | Switzerland          | Helvetia                         | Total War: Rome II                                 | #7F8488        | #ECC03B               |
 | Syria                | Assyria                          | Civilization 5 (Assyria)                           | #FFF4AE        | #FFA90D               |
+| Tadmur               | Palmyra                          | Total War: Rome II - Imperator Augustus (Palmyra)  | #FBB517        | #E6DCC8               |
 | Taiwan               |                                  | Official flag                                      | #000094        | #FE0000               |
 | Tanzania             |                                  | Official flag                                      | #1EB53A        | #00A3DD               |
 | Tarascans            |                                  | Total War: Medieval 2 - Kingdoms                   | #FFA000        | #000000               |
@@ -414,6 +414,7 @@
 | Vandalia             |                                  | Total War: Rome                                    | #734B28        | #000000               |
 | Vastergotland        |                                  | Total War: Rome - Barbarian Invasion (Goths)       | #F74902        | #000000               |
 | Vatican              | Papal States                     | Total War: Medieval 2 (Papal States)               | #EFEFEF        | #DDB045               |
+| Venedia              | Wendish Empire                   | Crusader Kings 2                                   | #821432        | #C80000               |
 | Venezuela            |                                  | eRepublik (Old UI)                                 | #CB7BD2        | #000000               |
 | Venice               | Veneto                           | Total War: Medieval 2                              | #790303        | #DDB045               |
 | Veraguas             |                                  | Official flag                                      | #0F47AF        | #FFFFFF               |
@@ -425,7 +426,6 @@
 | Wales                |                                  | Total War: Medieval 2 - Kingdoms                   | #2BA224        | #C60000               |
 | Wallonia             |                                  | Official flag                                      | #FFD100        | #E4002B               |
 | Warwickshire         |                                  | Official flag                                      | #DD221D        | #FFFFFF               |
-| Wendish Empire       |                                  | Crusader Kings 2                                   | #821432        | #C80000               |
 | Yugoslavia           |                                  | Hearts of Iron 4                                   | #48497E        | #5E5FA4               |
 | Yunnan               |                                  | Hearts of Iron 4                                   | #729450        | #DEF7C6               |
 | Zulu                 |                                  | Civilization 6                                     | #783D02        | #F9F9F9               |
