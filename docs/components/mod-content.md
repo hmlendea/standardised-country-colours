@@ -1,6 +1,6 @@
 # Component: mod content
 
-The mod content is the build's entire product: one colour artefact per game edition. Victoria 3 receives a single country-definition file carrying 164 injections; Hearts of Iron IV receives a rewritten `common/countries/colors.txt` plus 41 per-country files; Imperator: Rome receives 67 per-country `setup/countries/` files.
+The mod content is the build's entire product: one colour artefact per game edition. Europa Universalis V receives 27 complete regional `in_game/setup/countries/` files carrying 89 rewritten tags; Hearts of Iron IV receives a rewritten `common/countries/colors.txt` plus 41 per-country files; Imperator: Rome receives 67 per-country `setup/countries/` files; Victoria 3 receives a single country-definition file carrying 164 injections.
 
 ## Location
 
@@ -37,16 +37,33 @@ INJECT:FRA = {
 #
 # Overrides the map colour of selected countries with the standardised values
 # documented in COUNTRY_COLOURS.md. Only the color key is injected, so every
-# other field of the vanilla country definition is left untouched.
+# other field of the vanilla country file is left untouched.
 #
 # Each comment records the vanilla country name, the hexadecimal palette colour,
 # and the palette source. Where the palette entry name differs from the vanilla
 # name, the palette name is appended in parentheses. Imperator: Rome exposes a
 # single map colour per country, so only the primary palette colour is applied.
 
-# Rome - #8B0000 - Official flag (Roman)
-INJECT:ROM = {
-	color = { 139 0 0 }
+# Rome - #8E001C - Official flag
+ROM = {
+\tcolor = rgb { 142 0 28 }
+}
+```
+
+## File shape (Europa Universalis V)
+
+```text
+# Standardised Country Colours
+#
+# Replaces the map colour of mapped countries in this regional file. Every
+# unmapped country block and every key other than `color` remains vanilla.
+
+# Genoa - #BE1622 - Official flag
+GEN = {
+\tcolor = rgb { 190 22 34 }
+
+\tculture_definition = ligurian
+\treligion_definition = catholic
 }
 ```
 
@@ -60,7 +77,7 @@ INJECT:ROM = {
 | `INJECT:<TAG>` | Three-letter tag, the block key | Must exist in vanilla |
 | `color = { R G B }` | Decimal red, green, blue, 0–255 | Range-checked |
 
-## Entry census
+## Entry census (Victoria 3)
 
 | Property | Value |
 |----------|-------|

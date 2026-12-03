@@ -1,6 +1,6 @@
 # Standardised Country Colours Architecture
 
-This document describes the verified current architecture of Standardised Country Colours, a cross-game project that assigns consistent, historically inspired map colours to selectable countries in various grand strategy games. Each edition is a content-only definition package for one game; this repository supports Hearts of Iron IV, Victoria 3, and Imperator: Rome, whose entire behaviour is produced by the game engine's country-definition loading and override contract. It documents the shipped override files, the palette they encode, and the constraints that govern any change to that content.
+This document describes the verified current architecture of Standardised Country Colours, a cross-game project that assigns consistent, historically inspired map colours to selectable countries in various grand strategy games. Each edition is a content-only definition package for one game; this repository supports Europa Universalis V, Hearts of Iron IV, Imperator: Rome, and Victoria 3, whose entire behaviour is produced by the game engine's country-definition loading and override contract. It documents the shipped override files, the palette they encode, and the constraints that govern any change to that content.
 
 ## 📑 Table of Contents
 
@@ -34,13 +34,13 @@ This document describes the verified current architecture of Standardised Countr
 
 ## 🎯 Purpose
 
-The repository supplies a single country-definition override file per game that injects one `color` key into 164 vanilla country definitions, replacing each country's map colour with a standardised value taken from the palette shared across the project's grand strategy game editions. The system boundary is the mod content directory and its launcher metadata; nothing outside that boundary executes.
+The repository supplies country-definition overrides per game that set one `color` key in each mapped vanilla country definition, replacing each country's map colour with a standardised value taken from the palette shared across the project's grand strategy game editions. The system boundary is the mod content directory and its launcher metadata; nothing outside that boundary executes.
 
 The audience is the mod maintainer, contributors proposing a colour change, and users diagnosing why a country's colour did or did not change. Recording these boundaries matters because the mod has no runtime of its own: every observable effect is produced by the host engine reading this file, so the architecture is the file layout plus the engine contract, and nothing more.
 
 ## 🌐 System Context
 
-The system is a packaged content directory consumed by Hearts of Iron IV, Victoria 3, and Imperator: Rome. Each launcher discovers the mod through its game-specific metadata or descriptor, the engine loads the country-definition files, and the game's override mechanism applies the shipped `color` key to the matching vanilla country. The shipped overrides are static data; the only actor that initiates behaviour is the game engine.
+The system is a packaged content directory consumed by Europa Universalis V, Hearts of Iron IV, Imperator: Rome, and Victoria 3. Each launcher discovers the mod through its game-specific metadata or descriptor, the engine loads the country-definition files, and the game's override mechanism applies the shipped `color` key to the matching vanilla country. The shipped overrides are static data; the only actor that initiates behaviour is the game engine.
 
 ```mermaid
 flowchart LR
@@ -117,9 +117,10 @@ The principal runtime sequence is:
 ### Mod Content
 
 Paths (inside the built folder, `out/<game>/standardised-country-colours/`):
+- Europa Universalis V: `standardised-country-colours/in_game/setup/countries/<region>.txt` for each region that holds a mapped tag
 - Hearts of Iron IV: `standardised-country-colours/common/countries/colors.txt`
-- Victoria 3: `standardised-country-colours/common/country_definitions/sc_country_colours.txt`
 - Imperator: Rome: `standardised-country-colours/setup/countries/<TAG>.txt` plus the preserved `countries.txt`
+- Victoria 3: `standardised-country-colours/common/country_definitions/sc_country_colours.txt`
 
 Responsibilities:
 - Carry all 164 country colour injections as `INJECT:<tag> = { color = { R G B } }` blocks.shipp
@@ -275,8 +276,12 @@ The principal dependency rules are:
 
 | Dependency | Responsibility | Integration Boundary | Architectural Consequence |
 |------------|----------------|----------------------|---------------------------|
+| Europa Universalis V at version `1.4.*` | Parses the metadata, loads the per-region country definitions, and resolves map colours | The engine's `in_game/setup/countries/` loader | An exact-path file replaces the vanilla region file whole, so a colour override must carry every other block of that file |
+| Europa Universalis V at version `1.4.*` | Parses the metadata, loads the per-region country definitions, and resolves map colours | The engine's `in_game/setup/countries/` loader | An exact-path file replaces the vanilla region file whole, so a colour override must carry every other block of that file |
+| Hearts of Iron IV at version `1.20.*` | Parses the descriptor, loads country colour definitions, and resolves map colours | The engine's `common/countries/` loader | A changed tag or country file path can invalidate an override |
+| Imperator: Rome at version `2.0.*` | Parses the descriptor, loads country definitions, and resolves map colours | The engine's `setup/countries/` loader | A changed tag or country file path can invalidate an override |
+| Vanilla country definitions | Supply the baseline country files and tag index the Europa Universalis V and Imperator builds preserve | Committed `vanilla/eu5/setup/countries/` and `vanilla/imperator/setup/countries/` snapshots; the installed game at runtime | The build is reproducible, while the runtime addressable tag set is dictated by the installed game |
 | Victoria 3 at version `1.15.*` | Parses the metadata, loads country definitions, runs the injection pass, and resolves map colours | The engine's definition loader and injection pass | Every invariant the repository can rely on is defined by the engine version, so a game update can change tags or injection behaviour |
-| Vanilla country definitions | Supply the baseline country files and tag index the Imperator build preserves | Committed `vanilla/imperator/setup/countries/` snapshot; the installed game at runtime | The build is reproducible, while the runtime addressable tag set is dictated by the installed game |
 | Standardised palette (`COUNTRY_COLOURS.md`) | Supplies the standardised colour each tag receives | Maintainer process, not runtime | Colours are curated at authoring time, so the shipped file carries no provenance beyond its comment header |
 
 ## 🚀 Deployment and Operations
@@ -372,10 +377,10 @@ The build derives the decimal triple from the palette hexadecimal, writes the pe
 |------|------|
 | Build entry point | `scripts/build.py` |
 | Shared build engine | `scripts/builder.py`, `scripts/palette.py`, `scripts/config.py` |
-| Game edition modules | `scripts/games/base.py`, `scripts/games/victoria3/`, `scripts/games/imperator/`, `scripts/games/hoi4/` |
+| Game edition modules | `scripts/games/base.py`, `scripts/games/eu5/`, `scripts/games/victoria3/`, `scripts/games/imperator/`, `scripts/games/hoi4/` |
 | Edition registry | `scripts/games/__init__.py` |
 | Palette snapshot | `src/colours.md` |
-| Vendored vanilla data | `vanilla/imperator/setup/countries/` (the vanilla index and shipped tag files) |
+| Vendored vanilla data | `vanilla/imperator/setup/countries/` (the vanilla index and shipped tag files), `vanilla/eu5/setup/countries/` (the shipped region files) |
 | Artwork inputs | `src/icon.png`, `src/preview.png` (shared by every edition) |
 | Mod content | `standardised-country-colours/common/country_definitions/sc_country_colours.txt` (in the built folder) |
 | Launcher metadata | `standardised-country-colours/.metadata/metadata.json` (in the built folder) |

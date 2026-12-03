@@ -4,7 +4,7 @@ Master navigation for the Standardised Country Colours repository knowledge base
 
 ## Repository summary
 
-Standardised Country Colours is a cross-game project that assigns consistent, historically inspired map colours to selectable countries in various grand strategy games. This repository supports Hearts of Iron IV, Imperator: Rome, and Victoria 3. It is a content-only mod that ships one colour override per game, injecting a `color` key into 164 vanilla country definitions, giving each mapped country a standardised map colour drawn from the palette shared across the project's editions. Every other field of an affected country definition — tier, country type, cultures, capital, religion, regnal numbers, subject cantons — is left to the base game because the mod uses the `INJECT:` definition-entry mode rather than restating the block.
+Standardised Country Colours is a cross-game project that assigns consistent, historically inspired map colours to selectable countries in various grand strategy games. This repository supports Europa Universalis V, Hearts of Iron IV, Imperator: Rome, and Victoria 3. It is a content-only mod that ships one colour override per game, setting a `color` key on the mapped vanilla country definitions and giving each mapped country a standardised map colour drawn from the palette shared across the project's editions. Every other field of an affected country definition — tier, country type, cultures, capital, religion, regnal numbers, subject cantons — is left to the base game because the mod adds or rewrites only the `color` key rather than restating the block.
 
 The repository owns no runtime. A build script, `scripts/build.py`, renders the mod folder from the shared palette snapshot in `src/colours.md` and the per-game mappings and rendering under `scripts/games/`; the folder is build output, never committed, and every observable effect is produced by the game engine reading it.
 
@@ -12,17 +12,19 @@ Current state, verified against the installed games (Victoria 3 `1.15.2`, launch
 
 | Metric | Value |
 |--------|-------|
-| Mapped country tags per game | Victoria 3: 164; Hearts of Iron IV: 143; Imperator: Rome: 67 |
-| Content files per game | 1 (`sc_country_colours.txt`, 825 lines for Victoria 3) | Hearts of Iron IV: `colors.txt` plus 41 per-country files; Imperator: Rome: 67 per-country files plus `countries.txt` |
-| Tags defined by vanilla (Victoria 3) | 835 |
+| Mapped country tags per game | Europa Universalis V: 89; Hearts of Iron IV: 143; Imperator: Rome: 67; Victoria 3: 164 |
+| Content files per game | Europa Universalis V: 27 complete regional files under `in_game/setup/countries/`; Hearts of Iron IV: `colors.txt` plus 41 per-country files; Imperator: Rome: 67 per-country files plus `countries.txt`; Victoria 3: 1 (`sc_country_colours.txt`) |
+| Tags defined by vanilla | Europa Universalis V: 2,353; Victoria 3: 835 |
 | Mapped tags present at the 1836 start (Victoria 3) | 64 |
 | Mapped tags that are formation targets (Victoria 3) | 37 |
 | Mapped tags that are both (Victoria 3) | 10 |
 | Mapped tags that are neither (release-only in practice, Victoria 3) | 40 |
 | Mapped tags also referenced by a conditional map-colour block (Victoria 3) | 28 |
 | Exact no-op mappings (Victoria 3) | 1 (`SCA`) |
-| Declared game version (Victoria 3) | `1.15.*` |
+| Declared game version (Europa Universalis V) | `1.4.*` |
+| Declared game version (Hearts of Iron IV) | `1.20.*` |
 | Declared game version (Imperator: Rome) | `2.0.*` |
+| Declared game version (Victoria 3) | `1.15.*` |
 | Declared mod version | `1.0.0` |
 
 ## Root document map
@@ -91,7 +93,7 @@ There is no `api-reference/` directory because the repository exposes no HTTP, R
 | [security.md](./security.md) | Trust boundary and content-integrity concerns |
 | [state-and-persistence.md](./state-and-persistence.md) | Why the repository owns no state |
 | [localisation.md](./localisation.md) | Language coverage of the shipped content |
-| [colour-mappings.md](./colour-mappings.md) | Full tables of every mapping in all three editions, with vanilla values |
+| [colour-mappings.md](./colour-mappings.md) | Full tables of every mapping in all four editions, with vanilla values |
 
 ### Operations and maintenance
 

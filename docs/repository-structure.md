@@ -30,6 +30,7 @@ vic3-standardised-country-colours/
 │   └── games/                                # one package per game edition
 │       ├── __init__.py                       # the edition registry
 │       ├── base.py                           # the edition contract
+│       ├── eu5/                              # the Europa Universalis V edition
 │       ├── hoi4/                             # the Hearts of Iron IV edition
 │       ├── imperator/                        # the Imperator: Rome edition
 │       └── victoria3/                        # the Victoria 3 edition
@@ -41,6 +42,8 @@ vic3-standardised-country-colours/
 │   ├── icon.png                              # shared Workshop artwork
 │   └── preview.png                           # shared launcher artwork
 ├── vanilla/                                  # vendored vanilla game data
+│   ├── eu5/                                  # the Europa Universalis V snapshot
+│   │   └── setup/countries/                  # the shipped regional country files
 │   └── imperator/                            # the Imperator: Rome snapshot
 │       └── setup/countries/                  # countries.txt and the shipped tag files
 └── (out/)                                    # generated, git-ignored
@@ -73,26 +76,31 @@ The mod folder is not tracked. It exists only as build output, so the repository
 | `scripts/config.py` | 20 | Shared project-wide configuration |
 | `scripts/games/__init__.py` | 11 | The registry of supported game editions |
 | `scripts/games/base.py` | 39 | The `GameEdition` contract every edition implements |
+| `scripts/games/eu5/__init__.py` | 18 | The registered Europa Universalis V edition |
+| `scripts/games/eu5/config.py` | — | Europa Universalis V identity, output layout, and tag mappings |
+| `scripts/games/eu5/render.py` | — | Renders Europa Universalis V regional files and metadata |
 | `scripts/games/victoria3/__init__.py` | 18 | The registered Victoria 3 edition |
 | `scripts/games/victoria3/config.py` | 216 | Edition identity, output layout, and the tag mappings |
 | `scripts/games/victoria3/render.py` | 112 | Renders the Victoria 3 content and metadata files |
 | `src/colours.md` | 487 | The shared palette snapshot the build reads |
 | `src/icon.png` | — | Shared Workshop artwork input, 1254x1254 RGB |
 | `src/preview.png` | — | Shared launcher artwork input, 1683x934 RGB |
-| `vanilla/imperator/setup/countries/countries.txt` | 682 | The vendored vanilla tag index, preserved verbatim in the build |
+| `vanilla/eu5/setup/countries/<region>.txt` | — | The 27 vendored vanilla regional country files the Europa Universalis V build rewrites |
 | `vanilla/imperator/setup/countries/<group>/<tag>.txt` | — | The 30 vendored vanilla country files the Imperator build overrides |
+| `vanilla/imperator/setup/countries/countries.txt` | 682 | The vendored vanilla tag index, preserved verbatim in the build |
 | `.gitignore` | 8 | Excludes archives, the build output, and transient files |
 
-The generated files appear only under `out/`: `common/country_definitions/sc_country_colours.txt` (830 lines, 164 commented `INJECT:` blocks), `.metadata/metadata.json` (22 lines), and the two copied PNGs.
+The generated files appear only under `out/`: EU5 regional country files, the Victoria 3 `common/country_definitions/sc_country_colours.txt` (830 lines, 164 commented `INJECT:` blocks), per-game `.metadata/metadata.json` files, and the copied PNGs.
 
 ## Structural conventions
 
-- **The mod folder mirrors each game's own `game/` tree.** `common/country_definitions/` is the counterpart of the game's own path; a wrong depth or a misspelled folder is never read, for either Victoria 3 or Imperator: Rome.
+- **The mod folder mirrors each game's own `game/` tree.** `common/country_definitions/` is the Victoria 3 counterpart, while `in_game/setup/countries/` is the Europa Universalis V counterpart; a wrong depth or a misspelled folder is never read.
 - **The mod folder is build output and per game.** It is rendered into `out/<game>/standardised-country-colours/` and never tracked, so the repository holds one copy of every value: in `src/colours.md`, the game edition's `config.py`, and the vendored `vanilla/<game>/` snapshot.
-- **The mod folder name is the release label.** `standardised-country-colours` appears in the archive name, the extracted directory name, and the GitHub release asset; the game key (`vic3`, `imperator`) distinguishes the per-edition archives.
+- **The mod folder name is the release label.** `standardised-country-colours` appears in the archive name, the extracted directory name, and the GitHub release asset; the game key (`eu5`, `vic3`, `imperator`) distinguishes the per-edition archives.
 - **Every release workflow builds then archives the same folder.** Each runs `scripts/build.py` for the tag's version, then archives the freshly built folder; none of them transforms content, and `github-release.yml` produces one archive per game edition.
 - **Provenance sits above each block.** A comment records the vanilla name, the palette hexadecimal value, and the palette source.
 - **The Imperator build reads vendored vanilla data.** `vanilla/imperator/setup/countries/` holds the vanilla index and every shipped tag's country file, so the build needs no game installation and stays reproducible everywhere; the files are a read-only snapshot of the vanilla `setup/countries/` tree.
+- **The Europa Universalis V build reads vendored vanilla data.** `vanilla/eu5/setup/countries/` holds one file per region that contains a mapped tag, so each shipped override is the vanilla region file with only the mapped `color` keys rewritten; like the Imperator snapshot, it is a read-only copy and keeps the build reproducible everywhere.
 - **No vanilla file name is copied.** `sc_country_colours.txt` cannot collide with `00_countries.txt`, `01_africa.txt`, `01_pacific_and_australasia.txt`, or `99_dynamic.txt`.
 - **The Workshop description is version-controlled.** `description/steam-workshop.bbcode` holds the item page body, so a page revision is reviewed and tracked like any other change. It is not part of the mod folder and is never archived into a release.
 
@@ -101,7 +109,7 @@ The generated files appear only under `out/`: `common/country_definitions/sc_cou
 `scripts/build.py` renders every registered mod folder from the shared palette snapshot in `src/colours.md` and the per-game configuration under `scripts/games/`:
 
 ```bash
-python3 scripts/build.py --game victoria3 --version 1.0.0
+python3 scripts/build.py --game eu5 --version 1.0.0
 ```
 
 The output is written to `out/<group>/<folder>/` by default, where `<group>` is the edition's output group (`vic3` for Victoria 3); `-o`/`--out`/`--output` selects another root and `-g`/`--game` selects one or more editions. Because the mod folder is not tracked, the build is the only way to produce it.
@@ -111,9 +119,10 @@ The output is written to `out/<group>/<folder>/` by default, where `<group>` is 
 The release workflows build the mod at the tag's version and archive it, so a release is the build output for that tag. A local greyscale of the same steps:
 
 ```bash
-python3 scripts/build.py --game victoria3 --game imperator --version 1.0.0
-(cd out/vic3 && zip -r "${OLDPWD}/standardised-country-colours_vic3_1.0.0.zip" "standardised-country-colours/")
+python3 scripts/build.py --game victoria3 --game imperator --game eu5 --version 1.0.0
+(cd out/eu5 && zip -r "${OLDPWD}/standardised-country-colours_eu5_1.0.0.zip" "standardised-country-colours/")
 (cd out/imperator && zip -r "${OLDPWD}/standardised-country-colours_imperator_1.0.0.zip" "standardised-country-colours/")
+(cd out/vic3 && zip -r "${OLDPWD}/standardised-country-colours_vic3_1.0.0.zip" "standardised-country-colours/")
 ```
 
 The archive root is the mod folder itself, so extracting it into the mod directory yields `<mod dir>/standardised-country-colours/`.
